@@ -1,0 +1,9 @@
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\Bin\UsrPivot_Table.dll
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\Bin\UsrPivot_Table.pdb
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.csproj.AssemblyReference.cache
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.GeneratedMSBuildEditorConfig.editorconfig
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.AssemblyInfoInputs.cache
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.AssemblyInfo.cs
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.csproj.CoreCompileInputs.cache
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.dll
+D:\App\181644-crm-bundle\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrPivot_Table\Files\obj\Release\UsrPivot_Table.pdb

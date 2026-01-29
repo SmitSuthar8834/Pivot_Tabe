@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/UsrPivot_Table/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/UsrPivot_Table/Data/**" />
+		<Compile Remove="$(PkgPath)/UsrPivot_Table/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/UsrPivot_Table/Schemas\**" />
+		<Compile Remove="$(PkgPath)/UsrPivot_Table/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrPivot_Table/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrPivot_Table/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrPivot_Table/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrPivot_Table/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrPivot_Table/Resources/**" />
+		<None Remove="$(PkgPath)/UsrPivot_Table/Assemblies/**" />
+		<None Remove="$(PkgPath)/UsrPivot_Table/Data/**" />
+		<None Remove="$(PkgPath)/UsrPivot_Table/SqlScripts/**" />
+		<None Remove="$(PkgPath)/UsrPivot_Table/Schemas/**" />
+		<None Remove="$(PkgPath)/UsrPivot_Table/Resources/**" />
+  </ItemGroup>
+</Project>

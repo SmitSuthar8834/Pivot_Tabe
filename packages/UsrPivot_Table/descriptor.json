@@ -1,0 +1,17 @@
+﻿{
+  "Descriptor": {
+    "UId": "30f1c0b9-925e-41ae-9a54-55969c707335",
+    "Name": "UsrPivot_Table",
+    "Type": 1,
+    "ModifiedOnUtc": "\/Date(1769683526000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrPivot_Table.csproj",
+    "DependsOn": [
+      {
+        "UId": "fbf9dd14-92d2-4e35-b193-e69ced12ae44",
+        "PackageVersion": "7.8.0",
+        "Name": "PivotTable"
+      }
+    ]
+  }
+}
